@@ -148,11 +148,11 @@ fail_under = 50
 src = "/"
 
 [tool.hatch.build.hooks.hatch-rs]
-env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 verbose = true
 abi3 = true
 module = "superstore"
 path = "."
+env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 
 [tool.hatch.build.targets.sdist]
 packages = [
