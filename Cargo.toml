@@ -12,13 +12,10 @@ crate-type = ["cdylib"]
 [dependencies]
 superstore = { path = "./rust", version = "*" }
 pyo3 = { version = "0.30.1", features = ["abi3", "multiple-pymethods"] }
-<<<<<<< before updating
 uuid = { version = "1.23", features = ["v4"] }
 rand = "0.10"
 chrono = "0.4"
 arrow = { version = "60", default-features = false, features = ["ipc"] }
-=======
->>>>>>> after updating
 
 [profile.release]
 panic = 'abort'

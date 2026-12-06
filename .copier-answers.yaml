@@ -4,7 +4,7 @@ _src_path: https://github.com/python-project-templates/base.git
 add_c_abi: false
 add_docs: true
 add_extension: rust
-add_pyodide: false
+add_pyodide: true
 add_wiki: false
 email: 3105306+timkpaine@users.noreply.github.com
 github: 1kbgz
