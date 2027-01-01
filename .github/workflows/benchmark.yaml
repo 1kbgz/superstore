@@ -39,11 +39,11 @@ jobs:
       run: |
         git fetch origin main:main || true
 
-    - uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+    - uses: actions-ext/python/setup@bf990e4d74d241214e633019febd122150d7d679
       with:
         version: "3.11"
 
-    - uses: actions-ext/rust/setup@af6343171cd1a86c4183da96de7eb96e15599662
+    - uses: actions-ext/rust/setup@fa33eede545587d3aaf9b68e82676abdea64dcde
 
     - name: Install dependencies
       run: make develop
